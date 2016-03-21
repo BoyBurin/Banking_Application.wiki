@@ -7,15 +7,15 @@
 **Purpose: **To list all of product backlog. <br>
 **Result:** <br>
 
-**1st Step -> ** Create UML class diagram
-**2nd Step -> ** Redesign application
-       * Log-in and Log-out
-       * Create user account
-       * Transfer
-       * Withdraw 
-       * Deposit 
-       * Calculating rate
+**1st Step -> ** Create UML class diagram <br>
+**2nd Step -> ** Redesign application <br>
+       * Log-in and Log-out <br>
+       * Create user account <br>
+       * Transfer <br>
+       * Withdraw <br>
+       * Deposit <br>
+       * Calculating rate <br>
        * Print statement
-**3rd Step -> ** Create user manual 
+**3rd Step -> ** Create user manual <br>
 
  
