@@ -15,7 +15,7 @@
        * Withdraw <br>
        * Deposit <br>
        * Calculating rate <br>
-       * Print statement
+       * Print statement <br>
 **3rd Step ->** Create user manual <br>
 
  
