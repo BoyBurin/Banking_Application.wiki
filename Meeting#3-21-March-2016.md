@@ -2,7 +2,7 @@
 **Date:** 21 March 2016 <br>
 **Time:** 13.45 - 14.25 <br>
 
-![](https://www.facebook.com/photo.php?fbid=467174833477618&set=a.464723707056064.1073741842.100005553164457&type=3&theater) <br>
+![](https://scontent-kul1-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/561443_467174833477618_8003676585493404572_n.jpg?oh=d76c7b37624c3e17ae09c8cba6815278&oe=5789361D) <br>
 
 **Purpose:**To list all of product backlog. <br>
 **Result:** <br>
